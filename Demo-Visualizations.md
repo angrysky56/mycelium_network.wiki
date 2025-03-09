@@ -4,8 +4,8 @@ Looking at the output from both demos, we can learn several interesting insights
 
 ![image](https://github.com/user-attachments/assets/ffd89540-4e3b-4684-93d4-518c93e48528)
 
-
-1. **Stable Ecosystem Dynamics**:
+Fixed-
+1. **Stable Ecosystem Dynamics**: 
    - The population counts remain constant throughout the simulation (15 plants, 6 herbivores, 4 decomposers)
    - This suggests the ecosystem has reached an equilibrium state where births and deaths balance out
 
