@@ -1,7 +1,9 @@
 Looking at the output from both demos, we can learn several interesting insights about the mycelium network simulations:
 
 ## From the Ecosystem Demo
-![image](https://github.com/user-attachments/assets/f4fa3c00-bc43-49bb-bcea-c5da5e3aeb68)
+
+![image](https://github.com/user-attachments/assets/ffd89540-4e3b-4684-93d4-518c93e48528)
+
 
 1. **Stable Ecosystem Dynamics**:
    - The population counts remain constant throughout the simulation (15 plants, 6 herbivores, 4 decomposers)
