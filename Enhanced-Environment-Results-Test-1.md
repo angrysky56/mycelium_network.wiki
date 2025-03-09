@@ -1,5 +1,6 @@
 mycelium_network on  main [?] via 🐍 v3.12.9 (venv) 
 ❯  python examples/enhanced_demo.py
+
 Enhanced Mycelium Network Demo
 ==============================
 
